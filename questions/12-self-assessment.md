@@ -12,3 +12,16 @@ Apply the five prompts in [the shared framework](00-question-framework.md) to ea
 8. Which executive or cross-functional disagreement did you handle especially well, and why?
 9. What technical strategy would your past teams say you made easier to execute?
 10. Which area of this library produces your least concrete, least measurable answers?
+
+## Research-informed enrichment
+
+11. Can you explain a design using a clear user journey, critical dependency path, and measurable success criterion?
+12. Do you name rejected alternatives and their organizational as well as technical costs?
+13. Can you distinguish availability, durability, consistency, security, and recoverability in your examples?
+14. Do your platform answers include adoption, documentation, support, and deprecation—not just implementation?
+15. Can you state the blast radius and containment plan for each major failure mode you mention?
+16. Do your security answers include identity, authorization, secrets, audit evidence, and an exception lifecycle?
+17. Can you quantify an outcome without confusing activity metrics with business or user value?
+18. Are your roadmap answers phased, owned, and able to accommodate changed evidence?
+19. Do you explain how you influenced people who did not report to you?
+20. Which enriched scenario should you rehearse next with a diagram and a timed, spoken answer?

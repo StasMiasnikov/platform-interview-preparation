@@ -12,3 +12,20 @@ Apply the five prompts in [the shared framework](00-question-framework.md) to ea
 8. Build a self-service diagnostic experience for product teams without exposing sensitive tenant data.
 9. Migrate observability vendors while preserving dashboards, historical context, and incident workflows.
 10. Explain an operational narrative to executives using incomplete and conflicting telemetry.
+
+## Research-informed enrichment
+
+11. Establish semantic conventions across telemetry emitted by many languages, frameworks, and acquired systems.
+12. Design a privacy-preserving correlation strategy for traces, logs, and user journeys.
+13. Create a telemetry contract for a platform capability so service teams can diagnose it without direct infrastructure access.
+14. Choose alerting and ownership boundaries for a shared dependency whose failures affect many products differently.
+15. Diagnose a high-cardinality incident where the monitoring backend itself becomes unreliable.
+16. Design a data-lineage and reproducibility model for an ML feature pipeline used in production decisions.
+17. Decide which telemetry must be immutable or audit-grade and which can be sampled or discarded.
+18. Build actionable observability for batch workflows whose failure is defined by freshness and correctness, not HTTP errors.
+19. Use profiling, tracing, metrics, and logs together to investigate a CPU-cost regression.
+20. Establish access controls and break-glass procedures for observability systems containing sensitive data.
+
+## Research anchors
+
+- [OpenTelemetry semantic conventions](https://opentelemetry.io/docs/specs/semconv/)
